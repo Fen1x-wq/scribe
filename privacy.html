@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scribe — политика конфиденциальности</title>
+<style>
+  :root { --ink: #1c1b29; --muted: #4d4b60; --accent: #5b4bff; --bg: #fbfbfe; --line: #e6e4f0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 72px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  p, li { color: var(--muted); }
+  ul { padding-left: 20px; }
+  a { color: var(--accent); }
+  .date { color: var(--muted); font-size: 14px; }
+  .en { margin-top: 48px; padding-top: 8px; border-top: 1px solid var(--line); }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Политика конфиденциальности Scribe</h1>
+  <p class="date">Действует с 14 декабря 2026 года</p>
+
+  <h2>Коротко</h2>
+  <p>Scribe — Android-приложение. У него нет своего сервера: записи, расшифровки, заметки, задачи и встречи хранятся только на вашем телефоне.
+    Данные уходят во внешние сервисы только туда, куда вы сами их направили, и напрямую с телефона.</p>
+
+  <h2>Какие данные обрабатываются</h2>
+  <ul>
+    <li><b>Аудиозаписи</b>, сделанные в приложении, импортированные вами или загруженные из вашего аккаунта Plaud.</li>
+    <li><b>Расшифровки, заметки, задачи и встречи</b>, которые приложение создаёт из записей.</li>
+    <li><b>Ключи и токены доступа</b> к сервисам, которые вы подключили. Они хранятся на телефоне.</li>
+  </ul>
+
+  <h2>Куда отправляются данные</h2>
+  <ul>
+    <li><b>Распознавание речи и AI-заметки.</b> Аудио отправляется выбранному вами сервису распознавания (по умолчанию Groq), текст расшифровки — выбранному AI-сервису (по умолчанию Google Gemini). Эти сервисы обрабатывают данные по своим правилам.</li>
+    <li><b>Plaud.</b> Если вы вошли в аккаунт Plaud, Scribe скачивает из него ваши записи.</li>
+    <li><b>Google Tasks и Google Calendar.</b> Если вы вошли через Google, Scribe по вашему действию создаёт задачи в Google Tasks и события в Google Calendar.</li>
+    <li><b>Битрикс24, Todoist, Notion, Obsidian, календарь телефона.</b> Задачи, встречи и заметки отправляются туда только по вашему действию или по включённой вами автоотправке.</li>
+  </ul>
+  <p>Мы не продаём данные, не показываем рекламу, не используем аналитику и не передаём данные третьим лицам сверх перечисленного.</p>
+
+  <h2>Данные Google</h2>
+  <p>При входе через Google Scribe запрашивает:</p>
+  <ul>
+    <li><code>email</code> — чтобы показать, какой аккаунт подключён;</li>
+    <li><code>https://www.googleapis.com/auth/tasks</code> — чтобы создавать задачи в Google Tasks;</li>
+    <li><code>https://www.googleapis.com/auth/calendar.events</code> — чтобы создавать события в Google Calendar.</li>
+  </ul>
+  <p>Scribe только создаёт новые задачи и события по вашей команде. Он не читает, не изменяет и не удаляет ваши существующие задачи и события,
+    не копирует данные Google к себе на сервер (сервера нет) и не передаёт их третьим лицам. Токены доступа хранятся только на телефоне.</p>
+  <p>Использование и передача информации, полученной через Google API, соответствует
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, включая требования Limited Use.</p>
+  <p>Отозвать доступ можно кнопкой «Выйти» в Scribe (Настройки → Интеграции) или на странице
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <h2>Хранение и удаление</h2>
+  <p>Записи и всё, что из них сделано, хранятся на телефоне, пока вы их не удалите. Удалите запись в приложении — удалятся аудио, расшифровка и заметки.
+    Удаление приложения стирает все его данные с телефона. Данные, уже отправленные в Google, Битрикс24, Todoist или Notion, удаляются в этих сервисах.</p>
+
+  <h2>Дети</h2>
+  <p>Scribe не предназначен для детей до 13 лет.</p>
+
+  <h2>Изменения и контакт</h2>
+  <p>Если политика изменится, новая версия появится на этой странице с новой датой. Вопросы:
+    <a href="mailto:werolay8@gmail.com">werolay8@gmail.com</a>.</p>
+
+  <div class="en">
+    <h1>Scribe Privacy Policy</h1>
+    <p class="date">Effective December 14, 2026</p>
+    <p>Scribe is an Android app with no servers of its own. Recordings, transcripts, notes, tasks and events are stored only on your phone.
+      Data leaves the phone only to services you choose, directly from the device: the speech-recognition and AI providers you select
+      (Groq and Google Gemini by default), your Plaud account if you sign in, and Google Tasks, Google Calendar, Bitrix24, Todoist, Notion
+      or Obsidian when you send items there. We do not sell data, show ads or use analytics.</p>
+    <p><b>Google user data.</b> When you sign in with Google, Scribe requests <code>email</code> (to show the connected account),
+      <code>https://www.googleapis.com/auth/tasks</code> (to create tasks) and <code>https://www.googleapis.com/auth/calendar.events</code>
+      (to create events). Scribe only creates new tasks and events at your request; it does not read, modify or delete your existing data,
+      does not store Google data on any server and does not share it with third parties. Access tokens are kept on the device.
+      Scribe's use and transfer of information received from Google APIs adheres to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      including the Limited Use requirements. You can revoke access with "Выйти" (Sign out) in the app or at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+    <p>Deleting a recording in the app deletes its audio, transcript and notes; uninstalling the app deletes all its data from the phone.
+      Scribe is not intended for children under 13. Contact: <a href="mailto:werolay8@gmail.com">werolay8@gmail.com</a>.</p>
+  </div>
+
+  <footer><a href="index.html">Scribe</a></footer>
+</main>
+</body>
+</html>
